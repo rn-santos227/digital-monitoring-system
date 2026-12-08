@@ -1,9 +1,11 @@
 import { fileURLToPath } from 'node:url'
 
 import { defineConfig } from 'vitest/config'
+import vue from '@vitejs/plugin-vue'
 
 export default defineConfig({
   plugins: [
+    vue(),
     {
       name: 'unit-test-nuxt-runtime-flags',
       transform(source, id) {
@@ -22,6 +24,7 @@ export default defineConfig({
   ],
   resolve: {
     alias: {
+      '~/components': fileURLToPath(new URL('./app/components', import.meta.url)),
       '~/constants': fileURLToPath(new URL('./app/constants', import.meta.url)),
       '~/types': fileURLToPath(new URL('./app/types', import.meta.url)),
       '~/utils': fileURLToPath(new URL('./app/utils', import.meta.url)),
