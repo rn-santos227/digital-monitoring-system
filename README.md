@@ -9,6 +9,12 @@ A Nuxt-based monitoring system for AFP personnel, unit organization, deployments
 - [`documentation/unit-testing-guide.md`](documentation/unit-testing-guide.md) explains how to run, organize, and extend the Vitest unit test suite.
 - [`AGENTS.md`](AGENTS.md) records repository conventions for domain naming, shared modules, frontend organization, backend API safety, RBAC, and audit logging.
 
+## In-app help
+
+Signed-in users can open **Help → FAQ** or **Help → Documentation** from the header. Both modals support search, expandable topics, scrolling, and keyboard navigation.
+
+Help content lives in `app/constants/pages/faq.constants.ts` and `app/constants/pages/documentation.constants.ts`. Sections inherit their page access from the route permission matrix. Add `requiredPermissions` to a section or article for more specific tab or action access; checks require all listed privileges unless `requiredPermissionMode` is `any`. The help composable uses the auth store helpers and filters inaccessible content before search.
+
 ## Tech stack
 
 - Nuxt 4 and Vue 3
