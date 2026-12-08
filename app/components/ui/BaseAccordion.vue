@@ -30,7 +30,7 @@
 </template>
 
 <script setup lang="ts">
-import { ref } from 'vue'
+import { computed, ref } from 'vue'
 import {
   BASE_ACCORDION_CONTENT_CLASSES,
   BASE_ACCORDION_ICON_CLASSES,
