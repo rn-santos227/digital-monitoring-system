@@ -3,6 +3,27 @@ export interface SelectOption {
   value: string
 }
 
+export type HelpKind = 'faq' | 'documentation'
+
+export interface HelpAccess {
+  readonly requiredPermissions?: readonly string[]
+  readonly requiredPermissionMode?: 'all' | 'any'
+}
+
+export interface HelpArticle extends HelpAccess {
+  readonly id: string
+  readonly title: string
+  readonly paragraphs: readonly string[]
+  readonly steps?: readonly string[]
+}
+
+export interface HelpSection extends HelpAccess {
+  readonly id: string
+  readonly title: string
+  readonly route?: string
+  readonly articles: readonly HelpArticle[]
+}
+
 export interface RadioOption {
   label: string
   value: string
