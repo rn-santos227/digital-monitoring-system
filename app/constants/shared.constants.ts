@@ -94,3 +94,12 @@ export const DASHBOARD_DISPLAY_OPTIONS_CLASSES = 'grid gap-3 md:grid-cols-2 xl:g
 export const DASHBOARD_PARAMETER_FIELDS_CLASSES = 'grid gap-4 md:grid-cols-2 xl:grid-cols-4'
 export const DASHBOARD_PARAMETERS_ACTION_CLASSES = 'flex flex-wrap gap-2'
 
+export const HELP_CONTENT_CLASSES = 'space-y-5'
+export const HELP_SEARCH_CLASSES = 'flex flex-col gap-3 sm:flex-row sm:items-end [&>div]:flex-1'
+export const HELP_ARTICLES_CLASSES = 'space-y-5'
+export const HELP_ARTICLE_CLASSES = 'space-y-2 text-sm leading-relaxed text-slate-600'
+export const HELP_ARTICLE_TITLE_CLASSES = 'font-semibold text-slate-900'
+export const HELP_STEPS_CLASSES = 'list-decimal space-y-2 pl-5'
+export const HELP_EMPTY_CLASSES = 'rounded-xl border border-dashed border-slate-200 p-6 text-center text-sm text-slate-500'
+export const HELP_FOOTER_CLASSES = 'flex justify-end'
+
